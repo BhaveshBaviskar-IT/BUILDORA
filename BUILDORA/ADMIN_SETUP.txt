@@ -1,0 +1,38 @@
+BUILDORA FINAL SETUP
+
+Run:
+  python -m pip install -r requirements.txt
+  python app.py
+
+Public website:
+  http://127.0.0.1:5000/
+
+Customer:
+  /login
+  /register
+  /account
+
+Customers must log in before placing a WhatsApp rental order.
+
+http://127.0.0.1:5000/admin
+
+PRIVATE ADMIN:
+  /buildora-control
+  Username: bhavesh
+  Password: Buildora@123
+
+Change ADMIN_USERNAME and ADMIN_PASSWORD in app.py before deployment.
+
+ADMIN FEATURES:
+- Add Buildora components
+- Edit existing products
+- Change price/day
+- Change security deposit
+- Change total stock
+- Change available stock
+- Change image/description/status
+- Enable/disable products
+- Rental/order tracking
+- 10% commission calculation
+
+The Add Owner option has been removed from the Admin UI.
