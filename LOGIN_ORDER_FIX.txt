@@ -1,4 +1,0 @@
-FIXED: Customer login was not being detected on the cart page.
-The cart now receives the Flask session login state, and /api/order also verifies the session.
-After login, open the cart again and Place Order on WhatsApp should work.
-If an old browser tab is open, hard refresh with Ctrl+F5 once.
